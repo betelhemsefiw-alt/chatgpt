@@ -1,0 +1,28 @@
+body{
+    color:white;
+    background-color:rgb(2, 57, 57);
+    font-style:italic;
+}
+h1{
+    color:blanchedalmond;
+
+}
+section{
+    padding: 20px;
+    margin:20px;
+
+}
+.sec{
+    color:rgb(163, 99, 99);
+}
+.header{
+    text-align: center;
+}
+.footer{ 
+    background-color: white;
+    color:blue;
+    text-align:right;
+    padding:20px;
+    cursor: pointer;
+
+}
